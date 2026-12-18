@@ -12,6 +12,7 @@ An independent equity research project evaluating United Rentals through integra
 
 ## Project Deliverables
 
+- [One-Page Investment Summary (PDF)](06%20-%20Final%20Deliverables/URI_Investment_Summary.pdf)
 - [Equity Research Report (PDF)](05%20-%20Research%20Report/URI_Equity_Research_Report.pdf)
 - [Excel Financial Model](02%20-%20Financial%20Model/URI_Financial_Model.xlsx)
 - [Python Analysis Notebook](04%20-%20Python%20Analysis/URI_Financial_Analysis.ipynb)
